@@ -1,4 +1,4 @@
-# Mario_In_Assembly-Nasm-
+# Mario_In_Assembly-Nasm-8086
 
 A side-scrolling Super Mario style platformer written in 16-bit x86 assembly (NASM).
 It builds into a single `MARIO.COM` program and runs in DOSBox, drawing straight into
@@ -37,7 +37,7 @@ Tools: [NASM](https://www.nasm.us/) and [DOSBox](https://www.dosbox.com/) 0.74-3
 
 1. In DOSBox, mount the project folder and switch to it, for example:
    ```
-   mount d C:\path\to\Mario_In_Assembly-Nasm-
+   mount d C:\path\to\Mario_In_Assembly-Nasm-8086
    d:
    ```
    Make sure `nasm` is on the DOSBox path (or copy `nasm.exe` into the folder).
